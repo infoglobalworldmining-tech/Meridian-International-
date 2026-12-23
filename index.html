@@ -30,9 +30,10 @@ body{margin:0;font-family:Arial;background:#f2f5f9;color:#0a1a3d;text-align:cent
 .install{display:block;margin:5px 20px;background:#000;color:#fff;padding:18px;border-radius:16px;font-weight:bold;border:2px solid #FFD700;cursor:pointer;width:calc(100% - 40px)}
 .bar{position:fixed;left:0;right:0;bottom:0;background:linear-gradient(90deg,#0a1a3d,#C5A880);padding:14px 20px;display:flex;justify-content:space-between;z-index:999}
 .bar a,.bar button{background:rgba(255,255,255,.25);color:#fff;border:none;padding:12px 20px;border-radius:14px;font-weight:bold;font-size:18px;text-decoration:none}
-</style></head><body>
+.blink-dot{display:inline-block;width:10px;height:10px;background:#00FF00;border-radius:50%;margin-right:6px;animation:blink 1s infinite}
+@keyframes blink{0%{opacity:1}50%{opacity:0.1}100%{opacity:1}}</style></head><body>
 <div class="hero">
-<div style="background:#0a1a3d;color:#FFD700;display:inline-block;padding:6px 14px;border-radius:20px;font-weight:bold;font-size:13px;">● GLOBAL - OPEN FOR BUSINESS</div>
+<div style="background:#0a1a3d;color:#FFD700;display:inline-block;padding:6px 14px;border-radius:20px;font-weight:bold;font-size:13px;"><span class="blink-dot"></span>GLOBAL - OPEN FOR BUSINESS</div>
 <img src="logo.jpg" class="logo">
 <p class="tag">Time is the most precious gift.</p>
 </div>
